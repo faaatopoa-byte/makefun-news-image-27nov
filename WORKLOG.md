@@ -92,3 +92,17 @@ by the parent agent.
   newline (verified with wc -c).
 - render_v2.py / scene_kit.py / layout_v2.py / build_v2.py NOT committed
   (template + this session's renderer; see ENTRY-NOTES.md).
+
+## F. GitHub (09:31–09:33 WIB)
+- whoami → faaatopoa-byte (id 360056078); push-dir to the SAME repo
+  faaatopoa-byte/makefun-news-image-27nov with parent
+  afbd844466233041e8d3164d8324140684706a0a (the v1 commit).
+- New commit 789ba92b5b48b10693336f45a65acff50e1a734b, tree
+  cb5f9ae6aa43e1950e3373e413018d15643ad883, 8 files.
+- Remote tree verified against the local tree: all 8 blob SHAs match
+  (entry.png b10e91ff, main.py f74de304, README 081da8bb, ENTRY-NOTES
+  3752e418, WORKLOG bb01f2c0, SOURCES 7c446036, LICENSE cd1e377b,
+  owner.json 95fb2e8d); the recomputed local tree sha equals the remote
+  tree sha. About/topics were already set on v1 and are unchanged.
+- NOT submitted — bundle, kit check and `makefun submit` are the parent
+  agent's job.

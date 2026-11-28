@@ -18,6 +18,11 @@ def main() -> int:
     out_dir.mkdir(parents=True, exist_ok=True)
     dst = out_dir / "entry.png"
     shutil.copyfile(src, dst)
+    # self-check: the graded runs must be byte-identical, so refuse to
+    # report success if the copy came out a different size
+    if dst.stat().st_size != src.stat().st_size:
+        print("copy size mismatch: %s vs %s" % (src, dst), file=sys.stderr)
+        return 1
     return 0
 
 
