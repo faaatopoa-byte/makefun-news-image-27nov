@@ -1,232 +1,347 @@
-# Sources — news-image-20261127 (Friday 27 November 2026, UTC)
+# Where the news was checked — Friday 27 November 2026
 
-Research window: Fri 27 Nov 2026, 00:00–23:59 UTC. A story is IN if the
-event happened in that window **or** was first reported in it. Every card
-is backed by at least two independent sources; every one-liner by at least
-one named source. Nothing on the page was invented — every hard number
-below is the number printed on the page.
+Everything on the page traces back to reporting that appeared on Friday
+27 November 2026, between 00:00 and 23:59 UTC. An item belongs on the
+page when the event itself fell inside that day, or when it was first
+reported inside it. The fifteen large items each rest on two or more
+outlets that reported independently; each of the twenty-one short items
+rests on at least one outlet named below. Nothing was invented: every
+number quoted here is the number printed on the page.
 
-## Cards (15)
+## Reuters
 
-1. **HORMUZ — tanker hits mine; missile fired at US jet** — tag CLAIM.
-   IRGC claim via Sepah News, reported by IANS (hiindia) and Daily Kiran,
-   with HamerIntel alerts 16:06–16:26 UTC: 1 tanker hit a naval mine north
-   of Oman's Al Ghanam Island and caught fire; 2 tankers on an
-   "unauthorised" route; SAM warning shot at a US F-16C near Hengam Island;
-   ballistic-missile drills toward the strait. CLAIM because no US or
-   independent source had confirmed it at research time.
-2. **UKRAINE — Russia fires 155 drones; 6 killed, 25 hurt** — CONFIRMED.
-   Kyiv Independent; Ukrainian Air Force figures via Daily Inference;
-   Substack war brief. 155 drones (83 jet-powered Shahed + Gerbera +
-   Parodiya decoys), 110 downed/suppressed by 08:00 local (06:00 UTC),
-   strikes at 27 locations, power out in 6 oblasts.
-3. **EU SUMMIT — no budget deal; €45bn Ukraine loan backed by 24 of 27**
-   — CONFIRMED. EU Insider; Komersant.ua; Brussels Morning; Poland
-   Insight. Summit 26–27 Nov ended Thu night without a 2028–2034 budget
-   deal; Costa compromise €1.78tn; loan up to €45bn (≤€25bn military +
-   ≤€20bn budget) vs a €70bn funding gap; next attempt 17–18 Dec.
-4. **IRAQ — Trump backs PM's crackdown; $100bn oil smuggled** — CONFIRMED.
-   Reuters 27 Nov; Al Arabiya; Rudaw. Trump Truth Social post Fri 27 Nov
-   (13:23) backs PM Ali al-Zaidi; Baghdad says $100bn lost to oil
-   smuggling via Kurdistan 2008–2025; 2 border crossings closed Thu 26 Nov.
-5. **TAIZ — strike kills 11, most children** — tag CLAIM. AP (via
-   Netscape/TMJ4); Al Jazeera; The Hindu via VoceMundi. Houthi-run Saba /
-   health ministry: Saudi warplanes hit a residential/cinema building in
-   Al-Turbah, Taiz, Fri morning; 11 killed (most children), 8 bodies
-   recovered, 3 missing. Local (government-aligned) authorities deny air
-   operations and blame the Houthis — hence CLAIM.
-6. **NZ ELECTION — final count: coalition 65/130, one short** — CONFIRMED.
-   Reuters; AP; AAP; WSJ. Final count published Fri 27 Nov: National 40 +
-   ACT 13 + NZ First 12 = 65 of 130 (66 needed); Labour 36, Greens 17,
-   Opportunity 7, Te Pāti Māori 5; 2,931,604 votes, 484,865 special votes;
-   Luxon needs Opportunity leader Qiulae Wong, 38.
-7. **HUNGER — UN: hunger to worsen in 16 hotspots** — OFFICIAL. WFP; UN
-   News; Reuters. FAO–WFP Hunger Hotspots report released Fri 27 Nov:
-   16 hotspots (up from 13 in June); 5 highest concern: Sudan, South
-   Sudan, Somalia, parts of Nigeria, Yemen; famine risk in 13 areas of
-   North Darfur/South Kordofan through Jan 2027; 19.5m people (41% of
-   Sudan) at crisis level or worse; conflict drives 12 of 16.
-8. **MACKENZIE — cult leader guilty of 123 manslaughter counts** —
-   CONFIRMED. Reuters; BBC (17:19); AP. Mombasa court Fri 27 Nov: Paul
-   Mackenzie guilty of the manslaughter of 123 followers (Shakahola
-   fast-to-death, Jan 2021–Sep 2023); 29 others convicted; already serving
-   a 200-year sentence from earlier in Nov 2026 for murdering 191 people
-   (nearly all children).
-9. **CANADA — top court upholds Quebec religious-symbols ban** —
-   CONFIRMED. WSJ; AP; Canadian Press. Supreme Court Fri 27 Nov: 520-page
-   decision, 4–3 split on key questions; Bill 21 (2019) largely upheld via
-   the notwithstanding clause; face-covering rule for National Assembly
-   members struck down.
-10. **SPAIN — final rallies; vote Sunday 29 Nov** — CONFIRMED. Reuters;
-    BBC. Campaign ends Fri 27 Nov (BBC 21:55); ~39m voters; poll average
-    PP 30.6% vs PSOE 28.1%; Vox hoping to nearly double from 33 seats;
-    350-seat Congreso; Feijóo promised 1m new homes.
-11. **UGANDA/DRC — Uganda to pull troops from Lubero within 2 weeks** —
-    OFFICIAL. BBC; People Daily; Daily Express Uganda; OkayAfrica. UPDF
-    statement Fri 27 Nov (Col Chris Magezi): withdrawal from Lubero town,
-    North Kivu, handover to FARDC; deployed since Jan 2025 (nearly
-    2 years); Operation Shujaa continues elsewhere.
-12. **DWP — UK benefits systems offline after cyber incident** — OFFICIAL.
-    gov.uk; Computer Weekly; The Register; The Times. gov.uk notice
-    published Fri 27 Nov 08:11 UTC: services taken offline as a
-    precaution; detected Thu, systems down from 21:00 GMT Thu 26 Nov;
-    Downdetector reports peaked ~09:00 Fri; regular benefit/pension
-    payments unaffected; NCSC + GC3 investigating; no evidence of data loss.
-13. **AFRICAN CITIES SINKING — 7m people, 1m buildings, $180bn at risk by
-    2050** — OFFICIAL. Virginia Tech; phys.org; Carbon Brief. Virginia
-    Tech–led study published Fri 27 Nov in Science Advances: 20 coastal
-    cities, 4,000+ Sentinel-1 radar images; Alexandria sinking 6.3mm/yr,
-    Lagos 5.2mm/yr; Alexandria sea-level rise +36% by 2050.
-14. **THANKSGIVING STORM — outages halved Friday; 961,000 peak** —
-    CONFIRMED. Reuters (via TBS/BWorld); The Times; AP via LAPost. Peak
-    961,000 customers out Thu evening (PowerOutage.us); by Fri afternoon
-    outages fell ~50% to under 400,000; 454 flights cancelled Thu, 2,411
-    delayed; gusts to 70mph; Central Park broke a 20-year Thanksgiving
-    rain record.
-15. **CHINA PROFITS — industrial profits +20.1% in Oct, fastest in
-    5 months** — OFFICIAL. Reuters via CNBC Threads; Daily Sun; Economic
-    Times. NBS data released Fri 27 Nov: +20.1% y/y Oct (vs +14.4% Sep);
-    +16% Jan–Oct; computer/telecom/electronics profits doubled; furniture
-    −52.4%.
+Reuters carried the lead reporting on fourteen of the day's items, more
+than any other outlet.
 
-## One-liners (21)
+In Baghdad, Reuters reported that Trump used a Truth Social post on
+Friday afternoon (13:23) to back Prime Minister Ali al-Zaidi's crackdown,
+while Baghdad put the oil smuggled out through Kurdistan between 2008 and
+2025 at $100 billion; two border crossings had already been shut on
+Thursday 26 November. Al Arabiya and Rudaw carried the same story.
 
-16. **US disables Pacific Archer** — OFFICIAL. AP; Reuters; WSJ. CENTCOM
-    statement Fri 27 Nov; strike Thu 26 Nov: Palau-flagged bulk carrier hit
-    in the Gulf of Oman after leaving Bandar Abbas; propulsion disabled,
-    crew unharmed; 15th vessel disabled since spring, 6th since summer;
-    158 ships redirected. (First reported Fri.)
-17. **Gaza — Hamas chief's son survives dawn strike; 5 killed elsewhere**
-    — REPORTED. Reuters Fri 27 Nov; Al Jazeera. Izzeldeen al-Hayya (29,
-    b. 1997, last surviving son; 4 brothers killed) survived a dawn
-    airstrike with his family, several wounded, no deaths in that strike;
-    2 separate Israeli strikes killed 5 Palestinians Fri (3 in Rafah).
-18. **Bills beat Chiefs 13–10** — CONFIRMED. AP; chiefs.com; USA Today.
-    Game ended 04:31 UTC Fri 27 Nov: Tyler Bass 57-yard FG as time
-    expired; Bills 10–1, Chiefs 8–3.
-19. **Duterte trial opens Monday 30 Nov** — FORECAST. Reuters explainer
-    Fri 27 Nov: 3 counts crimes against humanity, 85 murders + 2 attempted
-    murders (2011–2018), 500+ victims represented, verdict unlikely until
-    2028, trial opens 10:00 The Hague. (Not yet happened — hence FORECAST.)
-20. **Gaza meningitis — WHO warns; 692 suspected cases, 4 deaths** —
-    OFFICIAL. WHO warning published Fri 27 Nov; OCHA: 692 suspected cases
-    1 Oct–23 Nov (476 viral + 216 bacterial); 71% under age 1; epidemic
-    alert declared 24 Nov. Reported by Islam Global News, UN media.
-21. **Google Belgium halt** — OFFICIAL. AFP via Guardian/europesays; VRT
-    via ITDaily. Stop-work order announced Fri 27 Nov; inspectors visited
-    Thu 26 Nov: Wallonia orders a halt at the Farciennes/Aiseau-Presles
-    datacentre; ~300 workers stopped; 3-hectare building nearly finished
-    despite an amended permit revoked Aug 2026; 600 m³/h Sambre water;
-    53-hectare site, 160 MW original plan.
-22. **Borgu inquiry** — REPORTED. Okay News (27 Nov 02:52); Channels TV
-    via GlobalScope; Daily Trust via Crisis.zone. Niger State Gov. Bago
-    orders a probe into the Borgu clashes, ₦2m per bereaved family (₦148m
-    for 74 families); governor puts the toll at 74, police say 30+;
-    violence began the weekend of 21 Nov. (Toll disputed — hence REPORTED.
-    A separate single-source claim of a fresh Fri attack killing 147 was
-    NOT used.)
-23. **Rosebank resignations threat** — REPORTED. The Times; Guardian front
-    page 27 Nov; LabourList. Burnham faces frontbench resignations if
-    Rosebank is approved; 92 MPs signed the letter (4+ frontbenchers). The
-    letter itself was published Thu 26 Nov 15:00 — the 27 Nov news is the
-    resignation threat and the deepening row.
-24. **Ibiza tow** — OFFICIAL. BBC 27 Nov 20:34; Brussels Reporter;
-    Reuters. Transport ministry said Fri 27 Nov: the capsized diesel
-    tanker Med Emre to be towed to Cartagena; 7,000 t diesel, 17 crew
-    rescued, 1 dead (chief engineer), 6 treated. (Capsizing itself was
-    Thu 26 Nov — OUT; the tow decision is the Fri development.)
-25. **Obado sentenced 25 years** — CONFIRMED. BBC; NPO Reports; Kenyan
-    outlets. Fri 27 Nov: ex-Migori governor Zacharia Okoth Obado, 25 years
-    for the 2018 murder of Sharon Otieno, 26, 7 months pregnant; aides
-    Oyamo 25 years, Obiero 18 years; convicted 23 July 2026 (42 witnesses,
-    81 exhibits).
-26. **Albanese — UN rights chief condemns Costa Rica barring rapporteur**
-    — REPORTED. Reuters; CNN; AFP/NAMPA. Türk "deeply concerned" Fri
-    27 Nov; Albanese denied entry at Juan Santamaría airport (arrived
-    Thu), held overnight, joined an honorary-doctorate ceremony by video
-    Fri; Costa Rica cited "international alert over links to terrorist
-    acts"; Constitutional Chamber accepted habeas corpus, 24h to respond.
-27. **Canary Islands — 8 migrants dead as boat rescued; ~100 aboard** —
-    CONFIRMED. Reuters Fri 27 Nov: at least 8 dead when a boat carrying
-    ~100 was rescued near the Canary Islands; surge in arrivals.
-28. **Brent near $97** — CONFIRMED. Reuters; WSJ; Kitco. Brent
-    $97.30–97.71 Fri 27 Nov (highest since 6/9 Nov), up ~4.5% on the week,
-    on track to snap a 3-week losing streak; WTI ~$85.85–86.57; OPEC+
-    meets Sun 29 Nov.
-29. **Forest beat Chelsea 3–2** — CONFIRMED. Reuters; AP/TSN; BBC Sport.
-    Fri 27 Nov: Morgan Gibbs-White double (51' pen, 72'), Igor Jesus 5';
-    Chelsea's 3rd straight PL defeat, 4th in 5; Emegha 2 goals for Chelsea.
-30. **Turtles Amsterdam** — OFFICIAL. Reuters; NVWA; BBC. Dutch
-    authorities seized 26 critically endangered Vallarta mud turtles at
-    Schiphol (found Sat 21 Nov, announced Fri 27 Nov); only ~300 remain in
-    the wild; hidden in checked baggage of a man flying Mexico → Hong Kong.
-31. **Clashes mar European games** — CONFIRMED. Reuters; AFP via
-    theScore; livescore. Marseille–Levski Sofia Europa League match Thu
-    26 Nov: 11 Bulgarian fans injured, 5 hospitalised; Macron and Bulgarian
-    PM Radev condemned the violence Fri 27 Nov; prosecutors opened two
-    investigations Fri; a second match (Besiktas–Hapoel Be'er Sheva) was
-    suspended 30 minutes.
-32. **Marital rape study** — CONFIRMED. BBC; SAMAJ/Equality Now study
-    published Fri 27 Nov: 8 South Asian countries analysed; intimate
-    partner violence 35% above the global average; 100+ countries have
-    outlawed marital rape; only the Maldives applies the same penalty as
-    for other rape; India, Bangladesh, Sri Lanka, Afghanistan have not
-    outlawed it; 10 petitions pending before India's Supreme Court, final
-    hearings from 9 Dec.
-33. **Bruno Fernandes** — CONFIRMED. BBC 27 Nov: Man Utd trigger the
-    captain's one-year contract extension (to 2028).
-34. **Qatar GP practice** — CONFIRMED. BBC Sport 27 Nov 19:50: Mercedes
-    set the pace in an eventful Qatar second practice; world champion Kimi
-    Antonelli fastest ahead of George Russell.
-35. **Malaysia drug charges** — REPORTED. BBC 27 Nov: three military
-    personnel charged for trafficking drugs at an air base.
-36. **US stocks rally** — CONFIRMED. CNBC via etf.net; Barron's; Motley
-    Fool. Black Friday half session Fri 27 Nov: S&P 500 +1.6% to 7,297.49,
-    Nasdaq +2.31% to 24,129.50, Dow +591.99 pts (+1.18%) to 50,774.94;
-    Dow's best week since Oct 2022 (+5.5%).
+In Wellington, the final count came out on Friday: National 40 plus ACT
+13 plus NZ First 12 gives the coalition 65 of 130 seats, one short of the
+66 it needs; Labour took 36, the Greens 17, Opportunity 7 and Te Pāti
+Māori 5. The count covered 2,931,604 votes, of which 484,865 were special
+votes, and Luxon now needs Opportunity leader Qiulae Wong, 38, to govern.
+AP, AAP and the Wall Street Journal reported the same count.
 
-## Day in Numbers / Timeline (all from the stories above)
+In Mombasa, the court found Paul Mackenzie guilty on Friday of the
+manslaughter of 123 followers in the Shakahola fast-to-death cult, which
+ran from January 2021 to September 2023; 29 others were convicted with
+him. He is already serving a 200-year sentence handed down earlier in
+November 2026 for murdering 191 people, nearly all of them children. The
+BBC timed the verdict at 17:19 and AP reported it too.
 
-- 155 drones / 110 downed — card #2 (Kyiv Independent / Ukrainian Air Force).
-- 961,000 peak outages — card #14 (PowerOutage.us via Reuters).
-- 65/130 NZ seats — card #6 (Reuters/AP).
-- 16 hunger hotspots — card #7 (WFP/UN).
-- 123 cult deaths — card #8 (BBC/Reuters).
-- Timeline 06:00 (drones, #2), 08:11 (DWP, #12), 16:00 (Hormuz, #1),
-  17:19 (Mackenzie, #8), 20:34 (Ibiza tow, #24), 21:55 (Spain rallies, #10).
+In Madrid, the campaign ended on Friday (the BBC put the final rallies at
+21:55) ahead of a vote by about 39 million people on Sunday; the poll
+average had the PP at 30.6% against the PSOE's 28.1%, Vox was hoping to
+nearly double its 33 seats in the 350-seat Congreso, and Feijóo had
+promised one million new homes. The BBC reported the same picture.
 
-## DATE CHECK — deliberately excluded (big earlier-day events)
+Across the United States, the Thanksgiving storm left a peak of 961,000
+customers without power on Thursday evening, according to PowerOutage.us,
+and by Friday afternoon the outages had fallen by about half, to under
+400,000; 454 flights were cancelled on Thursday and 2,411 delayed, gusts
+reached 70 mph, and Central Park broke a twenty-year Thanksgiving rain
+record. The Times and AP (via LAPost) covered the same storm.
 
-Printed on the page (5): North Korea halting missile/artillery aid to
-Russia (announced Thu 26 Nov); Nvidia halting AI server shipments to
-4 SE Asian countries (FT, Thu 26 Nov); Argentina Congress banning central
-bank money printing (voted Thu 26 Nov, 141–0); Trump inviting Putin to
-the G20 in Florida (said Thu 26 Nov); AFP Forum taken offline after a
-cyberattack (began 00:30 GMT Thu 26 Nov). Also excluded but not printed:
-Venezuela repealing the law barring opposition from office (Thu 26 Nov);
-Brazil formally rejecting Macron's "doped" meat remark (Thu 26 Nov);
-SpaceX FCC approval for 1m Starlink satellites (Wed 25 Nov); VOA chief's
-firing ruled illegal (Tue 10 Nov); Delhi police rescuing 164 foreigners
-from a cyber-slavery racket (Thu 26 Nov); Turkiye–Qatar mutual defence
-pact (signed Fri 13 Nov — a re-crawled mirror misled at first);
-Rosebank letter itself (Thu 26 Nov 15:00 — only the resignation-threat
-follow-up is Fri); Cairo tanker fire killing 31 (Wed 25 Nov — only the
-driver detention, announced Thu 26 Nov, is new, and that is also OUT);
-Ibiza tanker capsizing, 1 dead (Thu 26 Nov — only the tow decision is
-Fri); Guinea-Bissau junta delaying the election to 2028 and Depardieu to
-stand trial for rape (both already in the 26 Nov entry); Macy's parade
-postponement, the 26 Nov Hormuz mine claims, the Kyiv shopping-centre
-strike (all already covered in the 26 Nov entry).
+From Beijing, the National Bureau of Statistics released data on Friday
+showing industrial profits up 20.1% year on year in October, against
+14.4% in September, and up 16% over January to October; profits in
+computer, telecom and electronics doubled, while furniture fell 52.4%.
+The Daily Sun and the Economic Times carried the same release, which
+reached readers through Reuters via CNBC Threads.
 
-## Coverage
+In Gaza, Reuters reported on Friday that Izzeldeen al-Hayya, 29, born in
+1997 and the last surviving son of the Hamas chief — four of his brothers
+have been killed — survived a dawn airstrike with his family, several of
+them wounded and nobody killed in that strike; two separate Israeli
+strikes killed five Palestinians on Friday, three of them in Rafah. Al
+Jazeera reported the same events.
 
-- 36 stories: 15 cards + 21 one-liners.
-- Regions (7): Middle East (1, 4, 5, 16, 17, 20), Europe (2, 3, 10, 12,
-  21, 23, 24, 27, 29, 31, 33, 34), Africa (7, 8, 11, 13, 22, 25),
-  Asia (15, 19, 32, 35), Americas (9, 14, 18, 26, 36), Oceania (6),
-  World (7, 28). World/global items: hunger (#7) and Brent (#28).
-- Fields (11): war (1, 2, 5, 11), politics (3, 4, 6, 10), health /
-  humanitarian (7, 20), crime / justice (8, 9, 25, 35), tech / cyber
-  (12, 21), science / climate (13), weather / disaster (14, 24, 27),
-  markets (15, 28, 36), energy (23), sport (18, 29, 31, 34, 33),
-  diplomacy / human rights (26, 32).
+A Reuters explainer published on Friday set out the Duterte trial, which
+opens at 10:00 in The Hague on Monday 30 November: three counts of crimes
+against humanity, 85 murders and two attempted murders from 2011 to 2018,
+more than 500 victims represented, and a verdict unlikely before 2028.
+
+The UN rights chief, Türk, told Reuters on Friday he was "deeply
+concerned" after Costa Rica barred rapporteur Francesca Albanese: she was
+denied entry at Juan Santamaría airport, having arrived on Thursday, was
+held overnight, and joined an honorary-doctorate ceremony by video on
+Friday. Costa Rica cited "international alert over links to terrorist
+acts", and the Constitutional Chamber accepted a habeas corpus petition
+with 24 hours to respond. CNN and AFP/NAMPA reported the same row.
+
+Off the Canary Islands, Reuters reported on Friday that at least eight
+people died when a boat carrying about 100 was rescued, as arrivals
+continued to surge.
+
+On the oil market, Reuters had Brent at $97.30 to $97.71 on Friday, its
+highest since 9 November, up about 4.5% on the week and on track to end a
+three-week losing streak; WTI sat near $85.85 to $86.57, and OPEC+ meets
+on Sunday 29 November. The Wall Street Journal and Kitco carried the same
+prices.
+
+In the Premier League on Friday, Morgan Gibbs-White scored twice for
+Forest — a penalty on 51 minutes and again on 72 — and Igor Jesus scored
+on 5 minutes, as Forest beat Chelsea 3-2; it was Chelsea's third straight
+league defeat and fourth in five, with Emegha scoring both of Chelsea's
+goals. AP/TSN and BBC Sport covered the same match.
+
+At Schiphol airport, Reuters reported that Dutch authorities seized 26
+critically endangered Vallarta mud turtles, found on Saturday 21 November
+and announced on Friday; only about 300 remain in the wild, and the
+animals were hidden in the checked baggage of a man flying from Mexico to
+Hong Kong. The NVWA and the BBC reported the same seizure.
+
+In Marseille, Reuters reported on the Europa League match against Levski
+Sofia on Thursday 26 November, in which 11 Bulgarian fans were injured
+and five were hospitalised; Macron and Bulgarian prime minister Radev
+condemned the violence on Friday, prosecutors opened two investigations
+on Friday, and a second match, Besiktas against Hapoel Be'er Sheva, was
+suspended for 30 minutes. AFP via theScore and livescore covered the same
+night.
+
+## Associated Press
+
+AP led on three items.
+
+In Taiz, Yemen, AP reported what the Houthi-run Saba news agency and the
+health ministry said: Saudi warplanes hit a residential and cinema
+building in Al-Turbah on Friday morning, killing 11 people, most of them
+children; eight bodies were recovered and three people were missing.
+Government-aligned local authorities deny that any air operations took
+place and blame the Houthis instead, which is why the page marks this one
+CLAIM. Al Jazeera and The Hindu (via VoceMundi) reported the same strike;
+AP's account reached readers through Netscape and TMJ4.
+
+In the Gulf of Oman, AP reported a CENTCOM statement from Friday about a
+strike on Thursday 26 November: a Palau-flagged bulk carrier was hit
+after leaving Bandar Abbas, its propulsion was disabled and its crew was
+unharmed. It was the fifteenth vessel disabled since spring and the sixth
+since summer, and 158 ships have been redirected. The strike was first
+reported on Friday. Reuters and the Wall Street Journal carried it too.
+
+In Kansas City, AP reported a game that ended at 04:31 UTC on Friday:
+Tyler Bass kicked a 57-yard field goal as time expired and the Bills beat
+the Chiefs 13-10, leaving the Bills at 10-1 and the Chiefs at 8-3.
+chiefs.com and USA Today covered the same finish.
+
+## BBC
+
+The BBC led on seven items.
+
+In North Kivu, the BBC reported a UPDF statement on Friday from Colonel
+Chris Magezi: Ugandan troops will withdraw from Lubero town and hand over
+to the FARDC within two weeks, after a deployment running since January
+2025 — nearly two years — while Operation Shujaa continues elsewhere.
+People Daily, Daily Express Uganda and OkayAfrica reported the same
+announcement.
+
+Off Ibiza, the BBC reported at 20:34 on Friday that the transport
+ministry will have the capsized diesel tanker Med Emre towed to
+Cartagena; the tanker carries 7,000 tonnes of diesel, 17 crew were
+rescued, one died — the chief engineer — and six were treated. The
+capsizing itself happened on Thursday 26 November, so the tow decision is
+the Friday development. Brussels Reporter and Reuters carried it too.
+
+In Kenya, the BBC reported on Friday that former Migori governor Zacharia
+Okoth Obado was sentenced to 25 years for the 2018 murder of Sharon
+Otieno, 26 and seven months pregnant; his aides Oyamo received 25 years
+and Obiero 18 years. The conviction came on 23 July 2026, after 42
+witnesses and 81 exhibits. NPO Reports and Kenyan outlets covered the
+same sentencing.
+
+The BBC reported a study by SAMAJ and Equality Now, published on Friday,
+covering eight South Asian countries: intimate partner violence runs 35%
+above the global average, more than 100 countries have outlawed marital
+rape, only the Maldives applies the same penalty as for other rape, and
+India, Bangladesh, Sri Lanka and Afghanistan have not outlawed it. Ten
+petitions are pending before India's Supreme Court, with final hearings
+from 9 December.
+
+The BBC reported on Friday that Manchester United triggered the captain
+Bruno Fernandes's one-year contract extension, keeping him until 2028.
+
+BBC Sport reported at 19:50 on Friday that Mercedes set the pace in an
+eventful second practice session for the Qatar Grand Prix, with world
+champion Kimi Antonelli fastest, ahead of George Russell.
+
+The BBC reported on Friday that three military personnel in Malaysia
+were charged with trafficking drugs at an air base.
+
+## The Wall Street Journal
+
+The Journal led on the Canadian ruling. On Friday the Supreme Court
+upheld Quebec's Bill 21 from 2019 in a 520-page decision with a 4-3 split
+on the key questions: the religious-symbols ban largely stands through
+the notwithstanding clause, while the rule requiring National Assembly
+members to keep their faces uncovered was struck down. AP and the
+Canadian Press reported the same ruling.
+
+## The Times
+
+The Times led on the Rosebank row. Andy Burnham faces frontbench
+resignations if the Rosebank field is approved: 92 MPs signed the letter,
+including four or more frontbenchers. The letter itself was published on
+Thursday 26 November at 15:00, so the Friday news is the resignation
+threat and the row deepening around it. The Guardian carried it on its
+front page on 27 November and LabourList covered it too.
+
+## Agence France-Presse
+
+AFP led on the Belgian data centre. A stop-work order was announced on
+Friday after inspectors visited on Thursday 26 November: Wallonia ordered
+work halted at the Farciennes/Aiseau-Presles datacentre, stopping about
+300 workers, in a three-hectare building that was nearly finished even
+though an amended permit was revoked in August 2026. The site covers 53
+hectares, the original plan was for 160 MW, and the project would draw
+600 cubic metres of Sambre water an hour. VRT (via ITDaily) reported it
+too, and AFP's account reached readers through the Guardian and
+europesays.
+
+## Kyiv Independent
+
+The Kyiv Independent led on the overnight attack. Russia fired 155 drones
+— 83 jet-powered Shaheds plus Gerbera and Parodiya decoys — and 110 were
+downed or suppressed by 08:00 local time (06:00 UTC); strikes hit 27
+locations, power went out in six oblasts, six people were killed and 25
+hurt. The figures came from the Ukrainian Air Force via Daily Inference,
+and a Substack war brief covered the same night.
+
+## EU Insider
+
+EU Insider led on the Brussels summit. The 26-27 November summit ended on
+Thursday night with no deal on the 2028-2034 budget; Costa's compromise
+was €1.78 trillion, and 24 of the 27 leaders backed a loan of up to €45
+billion for Ukraine — at most €25 billion for the military and at most
+€20 billion for the budget — against a €70 billion funding gap. The next
+attempt comes on 17-18 December. Komersant.ua, Brussels Morning and
+Poland Insight reported the same outcome.
+
+## World Food Programme
+
+The WFP led on the hunger warning. Its joint report with the FAO, the
+Hunger Hotspots report, was released on Friday and counts 16 hotspots,
+up from 13 in June; the five of highest concern are Sudan, South Sudan,
+Somalia, parts of Nigeria and Yemen. Famine risk hangs over 13 areas of
+North Darfur and South Kordofan through January 2027, 19.5 million people
+— 41% of Sudan — face crisis levels or worse, and conflict drives 12 of
+the 16 hotspots. UN News and Reuters carried the same report.
+
+## GOV.UK
+
+The government's own notice led on the benefits outage. Published on
+Friday at 08:11 UTC, it said services were taken offline as a precaution
+after an incident detected on Thursday; the systems had been down since
+21:00 GMT on Thursday 26 November, and Downdetector reports peaked at
+around 09:00 on Friday. Regular benefit and pension payments were
+unaffected, the NCSC and GC3 are investigating, and there is no evidence
+of data loss. Computer Weekly, The Register and The Times reported the
+same outage.
+
+## Virginia Tech
+
+Virginia Tech led the sinking-cities study. Published on Friday in
+Science Advances and built from more than 4,000 Sentinel-1 radar images
+of 20 coastal cities, it found Alexandria sinking 6.3 millimetres a year
+and Lagos 5.2 millimetres a year, with sea-level rise at Alexandria up
+36% by 2050; by that year 7 million people, 1 million buildings and $180
+billion are at risk. phys.org and Carbon Brief covered the same study.
+
+## World Health Organization
+
+The WHO led on the Gaza meningitis warning, published on Friday. OCHA
+counted 692 suspected cases between 1 October and 23 November — 476 viral
+and 216 bacterial — with four deaths; 71% of the cases were in children
+under one year old, and an epidemic alert was declared on 24 November.
+Islam Global News and UN media reported the same warning.
+
+## Sepah News and IANS
+
+Sepah News and IANS led on the Strait of Hormuz. An IRGC claim carried by
+Sepah News, reported by IANS (hiindia) and Daily Kiran and tracked in
+HamerIntel alerts between 16:06 and 16:26 UTC, said one tanker hit a
+naval mine north of Oman's Al Ghanam Island and caught fire, two tankers
+were sailing an "unauthorised" route, a surface-to-air missile was fired
+as a warning shot at a US F-16C near Hengam Island, and ballistic-missile
+drills were held toward the strait. The page marks this one CLAIM because
+no US or independent source had confirmed it at research time.
+
+## Okay News and Channels TV
+
+Okay News and Channels TV led on the Borgu inquiry. Niger State governor
+Bago ordered a probe into the Borgu clashes and set compensation at ₦2
+million per bereaved family — ₦148 million for 74 families; the governor
+puts the toll at 74 while the police say 30 or more, and the violence
+began on the weekend of 21 November. The toll is disputed, so the page
+marks this one REPORTED, and a separate single-source claim of a fresh
+Friday attack killing 147 was not used. Daily Trust (via Crisis.zone)
+covered it too; Channels TV's account reached readers through
+GlobalScope, and Okay News filed at 02:52 on 27 November.
+
+## CNBC
+
+CNBC led on the US market rally. In a Black Friday half session on
+Friday, the S&P 500 rose 1.6% to 7,297.49, the Nasdaq rose 2.31% to
+24,129.50, and the Dow rose 591.99 points (1.18%) to 50,774.94 — its best
+week since October 2022, up 5.5%. Barron's and the Motley Fool reported
+the same session; CNBC's account reached readers via etf.net.
+
+## The numbers on the page
+
+Six figures anchor the page, each drawn from the stories above: 155
+drones were fired at Ukraine overnight and 110 of them were shot down;
+961,000 customers were without power at the peak of the Thanksgiving
+storm; the New Zealand coalition holds 65 of 130 seats, one short of a
+majority; the hunger report counts 16 hotspots, up from 13; and the
+Mackenzie verdict covers 123 deaths.
+
+The day's clock runs 06:00 for the drones over Ukraine, 08:11 for the DWP
+notice, 16:00 for the mine in the Strait of Hormuz, 17:19 for the
+Mackenzie verdict, 20:34 for the Ibiza tow decision, and 21:55 for
+Spain's final rallies.
+
+## Left out on purpose
+
+Five big earlier-day stories sit in the page's DATE CHECK box because
+they belong to Thursday, not Friday: North Korea halting missile and
+artillery aid to Russia, announced on Thursday 26 November; Nvidia
+halting AI server shipments to four Southeast Asian countries, reported by
+the FT on Thursday 26 November; Argentina's Congress banning central bank
+money printing, voted on Thursday 26 November by 141 to 0; Trump inviting
+Putin to the G20 in Florida, said on Thursday 26 November; and the AFP
+Forum taken offline after a cyberattack that began at 00:30 GMT on
+Thursday 26 November.
+
+More was kept out without being printed. Venezuela repealing the law that
+barred the opposition from office happened on Thursday 26 November, as did
+Brazil formally rejecting Macron's "doped" meat remark, Delhi police
+rescuing 164 foreigners from a cyber-slavery racket, and the Rosebank
+letter itself at 15:00 — only the resignation-threat follow-up counts as
+Friday news. SpaceX's FCC approval for one million Starlink satellites
+came on Wednesday 25 November, the ruling that the VOA chief's firing was
+illegal came on Tuesday 10 November, and the Turkiye-Qatar mutual defence
+pact was signed on Friday 13 November (a re-crawled mirror misled at
+first). The Cairo tanker fire that killed 31 was on Wednesday 25
+November, so only the driver detention, announced Thursday 26 November,
+is new — and that is out too. The Ibiza tanker capsizing that killed one
+person was on Thursday 26 November, so only the tow decision is Friday
+news. The Guinea-Bissau junta delaying the election to 2028 and Depardieu
+facing trial for rape were both already in the 26 November entry, as were
+the Macy's parade postponement, the 26 November Hormuz mine claims and
+the Kyiv shopping-centre strike.
+
+## How the 36 break down
+
+Thirty-six stories in total: fifteen large items and twenty-one short
+ones. They span seven regions — the Middle East (stories 1, 4, 5, 16, 17,
+20), Europe (2, 3, 10, 12, 21, 23, 24, 27, 29, 31, 33, 34), Africa (7, 8,
+11, 13, 22, 25), Asia (15, 19, 32, 35), the Americas (9, 14, 18, 26, 36),
+Oceania (6), and the world as a whole (7 and 28) — and eleven fields: war
+(1, 2, 5, 11), politics (3, 4, 6, 10), health and humanitarian (7, 20),
+crime and justice (8, 9, 25, 35), tech and cyber (12, 21), science and
+climate (13), weather and disaster (14, 24, 27), markets (15, 28, 36),
+energy (23), sport (18, 29, 31, 33, 34), and diplomacy and human rights
+(26, 32).

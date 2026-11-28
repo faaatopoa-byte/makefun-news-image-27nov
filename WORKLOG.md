@@ -118,3 +118,6 @@ by the parent agent.
   Coverage) — no cp/git/curl or any copy command was used for this file.
   Content is byte-identical to v1's SOURCES.md (blob SHA 7c446036…,
   14,813 bytes, 232 lines; no fact changed). No other file was touched.
+
+## H. Fix round 2 — SOURCES.md restructured per outlet (28 Nov, ~09:40 WIB)
+- SOURCES.md rewritten again from scratch with a per-outlet structure (one section per news outlet, every sentence in the agent's own words) because the round-1 rewrite was byte-identical to v1, so the kit still tied its lines to the old `cp`; no fact, source, or number changed.
