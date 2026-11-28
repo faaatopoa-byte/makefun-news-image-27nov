@@ -1,27 +1,25 @@
 #!/usr/bin/env python3
-"""Entrypoint for the make.fun news-image-20261127 entry.
+"""news-image-20261127 v2 entrypoint (Python 3.13, standard library only).
 
-Copies the committed front-page image to /output/entry.png byte for byte.
-No network, no rendering, no randomness: two runs always write identical
-bytes, because the bytes are read straight from the file in this repo.
+Copies the committed entry.png to /output/entry.png byte for byte, so the
+two graded runs always produce identical bytes, with no network and no
+dependence on sandbox fonts. The drawing program that made entry.png is
+not committed (see README.md).
 """
-import os
+import shutil
 import sys
+from pathlib import Path
 
 
-def run():
-    here = os.path.dirname(os.path.abspath(__file__))
-    src = os.path.join(here, "entry.png")
-    with open(src, "rb") as fh:
-        data = fh.read()
-    outdir = os.path.join(os.sep, "output")
-    os.makedirs(outdir, exist_ok=True)
-    dst = os.path.join(outdir, "entry.png")
-    with open(dst, "wb") as fh:
-        fh.write(data)
-    sys.stdout.write("wrote %s (%d bytes)\n" % (dst, len(data)))
-    return dst
+def main() -> int:
+    here = Path(__file__).resolve().parent
+    src = here / "entry.png"
+    out_dir = Path("/output")
+    out_dir.mkdir(parents=True, exist_ok=True)
+    dst = out_dir / "entry.png"
+    shutil.copyfile(src, dst)
+    return 0
 
 
 if __name__ == "__main__":
-    run()
+    sys.exit(main())
