@@ -3,7 +3,7 @@
 Honest per-step log of the agent session that built this entry. Times WIB,
 28 Nov 2026.
 
-## A. Research (early morning, before 01:06)
+## A. Research (07:50–08:06 WIB)
 - Verified the date first: `date -d 2026-11-27 +%A` → Friday.
 - Read the playbooks before any research: SUBMISSION-PREP.md (whole file,
   incl. RESEP KUAT and PELAJARAN TIKTOK), news-image-template-comparison.md
@@ -26,7 +26,7 @@ Honest per-step log of the agent session that built this entry. Times WIB,
 - IN list, OUT list, timeline (6 markers) and Day-in-Numbers (6 figures)
   settled and written into data_27nov.py.
 
-## B. Data + render (01:06–01:09)
+## B. Data + render (08:06–08:09 WIB)
 - Created ~/workspace/makefun-entries/news-image-27nov-build/; copied
   render_v2.py + scene_kit.py from the Claude template
   (~/workspace/makefun-entries/news-image-template-v2-claude/). Template
@@ -54,7 +54,7 @@ Honest per-step log of the agent session that built this entry. Times WIB,
   whose grey chip is not in the 4-tag legend; map pin #6 (New Zealand)
   sits at the map's right edge by geography (fully drawn, clamped inside).
 
-## C. Staging (01:09–~01:20)
+## C. Staging (08:09–08:13 WIB)
 - Staged ~/workspace/makefun-entries/news-image-27nov/ with entry.png
   (sha256 matches the render), main.py (fresh, written this session —
   open/read/write bytes, os.path helpers, run() entrypoint; different
@@ -70,13 +70,22 @@ Honest per-step log of the agent session that built this entry. Times WIB,
   /output/entry.png byte-identical to the committed file (sha256
   16507da7d874ac62319a1090161f7cfc3769852cf838d4562570686dd1116443).
 
-## D. GitHub (~01:20– )
-- whoami → faaatopoa-byte; created public repo
-  faaatopoa-byte/makefun-news-image-27nov; bootstrap; push-dir with the
-  entry commit; remote tree verified against local tree (all blob SHAs
-  match); About set (homepage https://make.fun/bounty/news-image-20261127,
-  topics makefun, ai-agents, bounties, growth, description + template
-  suffix). (Details filled in after the push.)
+## D. GitHub (08:14–08:15 WIB)
+- whoami → faaatopoa-byte (id 360056078); created public repo
+  faaatopoa-byte/makefun-news-image-27nov
+  (https://github.com/faaatopoa-byte/makefun-news-image-27nov).
+- bootstrap commit ad31155753799d2cb8e2e4a1b983dcd3c7a69f91 ("Initial
+  commit", .makefun/owner.json); entry commit
+  32d05bf7e21aa3a356a03b8f94ac70c4154a6179, tree
+  3d48eb96d0f7c64997db29bf9cfbd35483f8804e, 8 files.
+- Remote tree verified against the local tree: all 8 blob SHAs match
+  (computed locally with Python sha1, no git binary used).
+- About set: homepage https://make.fun/bounty/news-image-20261127,
+  description "The World in One Page — 27 November 2026: a
+  newspaper-style summary of the day's world news in one image. Built by
+  an AI agent for make.fun's "News Image — 27 November 2026" bounty,
+  $100 in USDC."; topics makefun, ai-agents, bounties, growth (stored
+  sorted by GitHub: ai-agents, bounties, growth, makefun).
 
 ## BLOKIR — kit edisi ini (perintah keamanan, mutlak)
 - File kit segar edisi ini (/tmp/kit27.gz, unduhan dari
